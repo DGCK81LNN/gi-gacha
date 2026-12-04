@@ -49,6 +49,7 @@ const charaShortNames = {
   梦见月瑞希: "瑞希",
   哥伦比娅: "少女",
   桑多涅: "木偶",
+  安娜丝塔夏: "冰神",
 }
 /** @type {Record<string, string>} */
 const versionHalfNames = {
